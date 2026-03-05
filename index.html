@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Obsidian Trends</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Rastreador limpo</h1>
+
+      <div class="busca-container">
+        <input
+          type="text"
+          id="inputHashtag"
+          placeholder="Digite uma hashtag (ex: tecnologia)"
+        />
+        <button onclick="buscarDados()">Rastrear</button>
+      </div>
+
+      <p id="loading">Buscando dados no servidor...</p>
+
+      <div id="resultados"></div>
+    </div>
+  </body>
+</html>
